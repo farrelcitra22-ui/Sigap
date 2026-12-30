@@ -1,0 +1,21 @@
+PATCH FITUR KELOLA DATA BENCANA - SIGAP LARAVEL
+
+Patch ini dibuat berdasarkan struktur proyek sigap-main.zip yang diperiksa.
+
+CARA MEMASANG DI WINDOWS:
+1. Hentikan server Laravel dengan Ctrl+C di terminal (opsional, tetapi disarankan).
+2. Ekstrak isi ZIP ini ke folder proyek yang sedang dipakai: C:\xampp\htdocs\sigap-main
+3. Pilih Replace/Timpa jika Windows meminta konfirmasi.
+4. Buka terminal VS Code pada folder proyek, jalankan:
+   php artisan optimize:clear
+   php artisan route:list
+5. Jalankan kembali:
+   php artisan serve
+6. Login sebagai Admin, buka Dashboard, lalu klik "Kelola Data Bencana".
+
+CATATAN:
+- Patch memakai tabel disasters dan kolom yang sudah ada pada migrasi proyek sumber.
+- Tidak perlu menjalankan migrate atau menghapus database.
+- Data bencana yang ditambahkan Admin otomatis diverifikasi dan tampil di halaman Informasi Bencana.
+- Hapus data akan ditolak jika data bencana sudah dipakai oleh korban, donasi, tugas relawan, penyaluran bantuan, atau laporan.
+- Pastikan backup folder proyek sebelum menimpa file.
